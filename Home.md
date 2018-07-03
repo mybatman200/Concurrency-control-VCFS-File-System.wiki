@@ -1,1 +1,1 @@
-Welcome to the Concurrency-control-VCFS-File-System wiki!
+http://www.jonbell.net/gmu-cs-475-spring-2018/homework-2/
